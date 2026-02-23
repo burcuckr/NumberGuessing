@@ -4,6 +4,8 @@ A simple command-line number guessing game built while learning Python fundament
 
 The program randomly selects a number between 1 and 100, and the player tries to guess it within a limited number of attempts depending on the selected difficulty level.
 
+The project is part of the Udemy – 100 Days of Code: The Complete Python Pro Bootcamp by Angela Yu.
+
 ---
 
 ## 📌 Features
